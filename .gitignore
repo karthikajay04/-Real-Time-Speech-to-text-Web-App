@@ -1,0 +1,78 @@
+# -----------------------------
+# OS
+# -----------------------------
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+
+# -----------------------------
+# Node
+# -----------------------------
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vite/
+.cache/
+
+# Environment files
+.env
+.env.*
+
+# npm/yarn/pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -----------------------------
+# Java / Maven
+# -----------------------------
+/target/
+*.class
+*.jar
+*.war
+*.ear
+logs/
+*.log
+
+# Include Maven wrapper jar? Usually kept in repo, so we ignore generic jars only
+
+# -----------------------------
+# IDEs / Editors
+# -----------------------------
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# -----------------------------
+# Temporary / Misc
+# -----------------------------
+*.swp
+*~
+*.tmp
+*.bak
+
+# Coverage
+coverage/
+
+# Optional: ignore per-project build directories
+my-audio-app/node_modules/
+my-audio-app/dist/
+backend/target/
+
+# Keep example envs in repo
+*.env.example
+
+# End of file
